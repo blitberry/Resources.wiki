@@ -1,3 +1,5 @@
+
+## Tone of Voice
 ## Writing Styles
 **Default:** Do not apply special writing style.
 
